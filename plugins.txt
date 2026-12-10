@@ -34,12 +34,12 @@ echarts-api:6.1.0-1321.v86c4c5114494
 extended-read-permission:92.v1b_f0c20b_75db_
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 forensics-api:4.1977.v0f55b_7ee93a_4
-git:5.11.0
-git-client:6.7.1
+git:5.11.1
+git-client:6.7.2
 git-forensics:4.2557.v2c7f200dfc72
 github:1.48.0
 github-api:1.330-492.v3941a_032db_2a_
-github-branch-source:1988.v87ea_66346560
+github-branch-source:1989.v8b_98b_d4859b_7
 github-checks:720.v0db_ec94b_9e9a_
 github-label-filter:1.0.0
 groovy:537.v741a_5a_f1b_581
@@ -80,7 +80,7 @@ pipeline-github:2.8-191.cb_1a_07f10b_a_f
 pipeline-graph-analysis:254.v0f63a_a_447dca_
 pipeline-graph-view:1053.v9df19e6ceed2
 pipeline-groovy-lib:822.vc95f70dea_db_7
-pipeline-input-step:568.v0c9db_2652741
+pipeline-input-step:569.v0f8e151653c2
 pipeline-milestone-step:152.v6e22b_8cfc66c
 pipeline-model-api:2.2293.v6e7193cec599
 pipeline-model-definition:2.2293.v6e7193cec599
