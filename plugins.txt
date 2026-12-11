@@ -3,9 +3,9 @@ ansicolor:542.v03d235fee02d
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
-azure-credentials:426.v5627e6a_4c7a_7
+azure-credentials:444.v97d1a_0335484
 azure-sdk:299.v3996878fe83a_
-azure-vm-agents:1124.v89b_2f7a_76f35
+azure-vm-agents:1127.vb_904a_b_d30a_12
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
 bouncycastle-api:2.30.1.87-312.v7904f076cdfd
@@ -35,7 +35,7 @@ extended-read-permission:92.v1b_f0c20b_75db_
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 forensics-api:4.1977.v0f55b_7ee93a_4
 git:5.11.1
-git-client:6.7.2
+git-client:6.7.3
 git-forensics:4.2557.v2c7f200dfc72
 github:1.48.0
 github-api:1.330-492.v3941a_032db_2a_
@@ -60,7 +60,7 @@ jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 jnr-posix-api:3.2.9-234.vb_cc6781d9b_04
 job-dsl:3759.v91c1108cc4dd
 jquery3-api:3.8.0-763.vde263c2767db_
-jsch:0.2.16-95.v3eecb_55fa_b_78
+jsch:2.28.3-111.v10294d67b_f72
 junit:1458.1460.vd53b_087eeb_2c
 kubernetes:4560.vc25b_83890c34
 kubernetes-client-api:7.3.1-256.v788a_0b_787114
