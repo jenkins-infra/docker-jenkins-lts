@@ -1,5 +1,5 @@
 analysis-model-api:14.22.0-1066.vb_4c7092d0579
-ansicolor:555.ve3080cb_b_7789
+ansicolor:559.v46cf58a_8fd1a_
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
