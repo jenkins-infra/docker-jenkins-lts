@@ -5,7 +5,7 @@ apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
 azure-credentials:444.v97d1a_0335484
 azure-sdk:299.v3996878fe83a_
-azure-vm-agents:1128.v95106d30ccd2
+azure-vm-agents:1130.va_b_0a_26b_88e90
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
 bouncycastle-api:2.30.1.87-312.v7904f076cdfd
