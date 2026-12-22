@@ -90,7 +90,7 @@ pipeline-stage-step:345.va_96187909426
 pipeline-stage-view:2.41
 plain-credentials:199.v9f8e1f741799
 plugin-util-api:7.1450.v332b_9d8a_c2df
-prism-api:1.30.0-856.va_76f3333a_226
+prism-api:1.30.0-873.v3e6ea_a_57b_3f2
 pubsub-light:1.19
 scm-api:732.v830c71a_cfed3
 scm-filter-branch-pr:264.v39ce4f34d572
