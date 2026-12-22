@@ -5,7 +5,7 @@ apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
 azure-credentials:444.v97d1a_0335484
 azure-sdk:299.v3996878fe83a_
-azure-vm-agents:1130.va_b_0a_26b_88e90
+azure-vm-agents:1140.vd8b_0133937a_3
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
 bouncycastle-api:2.30.1.87-312.v7904f076cdfd
@@ -22,7 +22,7 @@ commons-text-api:1.15.0-218.va_61573470393
 configuration-as-code:2160.v83dd55ee0c65
 copyartifact:805.v9d1393350780
 coverage:4.3685.vfda_95b_7de1e3
-credentials:1526.v40935b_b_7199d
+credentials:1527.v7e6fddefd489
 credentials-binding:728.v902a_273b_8947
 customizable-header:330.v8a_8d87511ea_1
 dark-theme:720.vb_5f22549e48a_
