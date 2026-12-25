@@ -3,7 +3,7 @@ ansicolor:562.v03df559b_e475
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 authentication-tokens:1.144.v5ff4a_5ec5c33
-azure-credentials:444.v97d1a_0335484
+azure-credentials:446.vdb_103a_6e593c
 azure-sdk:299.v3996878fe83a_
 azure-vm-agents:1170.v822ee14e9a_1e
 basic-branch-build-strategies:317.v85b_331d6cc42
@@ -58,7 +58,7 @@ jdk-tool:105.v6cc391d48d4c
 jersey2-api:2.48-180.ve47b_264f849b_
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 jnr-posix-api:3.2.9-234.vb_cc6781d9b_04
-job-dsl:3761.va_3c6516b_0739
+job-dsl:3769.v773522c3e505
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:2.28.9-115.v900409b_63eb_8
 junit:1458.1460.vd53b_087eeb_2c
