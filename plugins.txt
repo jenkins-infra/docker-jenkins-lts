@@ -21,7 +21,7 @@ commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
 configuration-as-code:2166.v72b_0b_61a_8482
 copyartifact:805.v9d1393350780
-coverage:4.3735.va_c1b_f05b_ec4c
+coverage:4.3738.ve34a_d7fa_58b_1
 credentials:1529.v0a_e9c32e06fe
 credentials-binding:728.v902a_273b_8947
 customizable-header:330.v8a_8d87511ea_1
@@ -30,13 +30,13 @@ data-tables-api:2.3.8-1684.v7368a_707ffd9
 display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1479.v62028b_9b_753a_
+echarts-api:6.1.0-1482.vc075ff47c1d6
 extended-read-permission:92.v1b_f0c20b_75db_
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
-forensics-api:4.2022.v6f0e417fe193
+forensics-api:4.2037.ve70b_ed03df3c
 git:5.12.0
 git-client:6.7.3
-git-forensics:4.2663.v0b_866cb_91d70
+git-forensics:4.2676.v6321f3c21b_85
 github:1.48.0
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1989.v8b_98b_d4859b_7
@@ -55,7 +55,7 @@ javax-activation-api:1.2.0-8
 javax-mail-api:1.6.2-11
 jaxb:2.3.9-143.v5979df3304e6
 jdk-tool:105.v6cc391d48d4c
-jersey2-api:2.48-180.ve47b_264f849b_
+jersey2-api:2.48-190.v0f52f2659580
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 jnr-posix-api:3.2.9-234.vb_cc6781d9b_04
 job-dsl:3775.vcb_e6f48888f3
@@ -90,7 +90,7 @@ pipeline-stage-step:345.va_96187909426
 pipeline-stage-view:2.41
 plain-credentials:199.v9f8e1f741799
 plugin-util-api:7.1472.v8a_c550f659dc
-prism-api:1.30.0-891.vf3c5ddb_d48f5
+prism-api:1.30.0-895.v7e4f4da_fc50b_
 pubsub-light:1.19
 scm-api:732.v830c71a_cfed3
 scm-filter-branch-pr:264.v39ce4f34d572
@@ -107,7 +107,7 @@ timestamper:1042.v7996c05c9c96
 token-macro:477.vd4f0dc3cb_cf1
 trilead-api:2.284.v1974ea_324382
 variant:88.ve669a_7ecb_e39
-warnings-ng:13.10641.vc0c4c73a_2b_a_2
+warnings-ng:13.10651.v0b_d22928d176
 windows-azure-storage:535.v20d12167fa_70
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
